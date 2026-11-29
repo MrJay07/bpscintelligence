@@ -1,0 +1,30 @@
+[
+ {
+  "type": "numbering_irregularity",
+  "chapter": "C. HISTORY OF MODERN INDIA",
+  "expected": 505,
+  "found": 514,
+  "page": 102
+ },
+ {
+  "type": "numbering_irregularity",
+  "chapter": "B. CHEMISTRY",
+  "expected": 200,
+  "found": 150,
+  "page": 340
+ },
+ {
+  "type": "numbering_irregularity",
+  "chapter": "MISCELLANEOUS",
+  "expected": 48,
+  "found": 58,
+  "page": 428
+ },
+ {
+  "type": "numbering_irregularity",
+  "chapter": "MISCELLANEOUS",
+  "expected": 59,
+  "found": 48,
+  "page": 429
+ }
+]

@@ -1,0 +1,271 @@
+{
+  "_label": "AI-written study notes (Claude). Not from the source book or BPSC. Verify against standard references (NCERT, Laxmikanth, Bihar Economic Survey) before relying on them.",
+  "notes": {
+    "HIS_BIH/BHN/BHN_GAN": {
+      "title": "Champaran Satyagraha & Gandhian movements in Bihar",
+      "explain": "Champaran (1917) was Gandhi's first satyagraha in India. It targeted the tinkathia system, under which tenants of European indigo planters had to grow indigo on 3 kathas out of every 20 (3/20 of their land). Bihar then became a stronghold of the Non-Cooperation, Civil Disobedience and Quit India movements.",
+      "facts": [
+        "Raj Kumar Shukla, a Champaran cultivator, persuaded Gandhi at the Lucknow Congress session (December 1916) to visit Champaran.",
+        "Gandhi reached Champaran in April 1917; associates included Rajendra Prasad, Brajkishore Prasad, Anugrah Narayan Sinha, Mazharul Haque, J.B. Kripalani and Mahadev Desai.",
+        "The government appointed the Champaran Agrarian Committee (Gandhi was a member); the Champaran Agrarian Act, 1918 abolished tinkathia.",
+        "Bihar Vidyapeeth (Patna) was inaugurated by Gandhi in February 1921 during the Non-Cooperation Movement; Sadaqat Ashram became the Congress headquarters in Bihar.",
+        "The 1922 Congress session at Gaya was presided over by C.R. Das; the council-entry debate there led to the Swaraj Party.",
+        "Quit India, 11 August 1942: seven students were shot while hoisting the tricolour at the Patna Secretariat (Shaheed Smarak / 'Saat Murti').",
+        "Jayaprakash Narayan escaped from Hazaribagh Central Jail in November 1942 and organised the underground 'Azad Dasta'."
+      ],
+      "traps": [
+        "Champaran (1917, indigo, Bihar) vs Kheda (1918, revenue, Gujarat) vs Ahmedabad (1918, mill workers, first hunger strike).",
+        "Tinkathia = 3/20 of land, not 3/10.",
+        "Gaya session 1922 = C.R. Das; Ramgarh session 1940 (then in Bihar, now Jharkhand) = Maulana Azad."
+      ],
+      "bihar": "Every item above is Bihar-specific; BPSC repeatedly asks who invited Gandhi, the year, the planters' system and Gandhi's associates.",
+      "expect": ["Gandhi's Champaran associates", "Tinkathia system", "Patna Secretariat martyrs (1942)", "Bihar Vidyapeeth / Sadaqat Ashram", "Azad Dasta"],
+      "revision": ["1916 invite (Lucknow) -> 1917 Champaran -> 1918 Act", "11 Aug 1942 Patna Secretariat", "Nov 1942 JP escapes Hazaribagh jail"]
+    },
+    "HIS_BIH/BHN/BHN_1857": {
+      "title": "Revolt of 1857 in Bihar",
+      "explain": "In Bihar the revolt was led above all by Babu Kunwar Singh of Jagdishpur (Bhojpur/Shahabad). Patna saw an early, quickly suppressed rising under Peer Ali.",
+      "facts": [
+        "Peer Ali, a Patna bookbinder, was hanged in July 1857 on the orders of Patna Commissioner William Tayler.",
+        "The sepoys at Danapur cantonment revolted on 25 July 1857 and joined Kunwar Singh.",
+        "Kunwar Singh, then about 80, besieged the British at Arrah and fought campaigns across north India, as far as Rewa, Banda and Azamgarh.",
+        "While crossing the Ganga he was wounded and is said to have cut off his own injured arm; he died at Jagdishpur on 26 April 1858.",
+        "His brother Amar Singh continued the struggle after his death."
+      ],
+      "traps": [
+        "Leader of 1857 in Bihar = Kunwar Singh (not Tantia Tope or Nana Saheb).",
+        "Danapur (sepoy rising) vs Jagdishpur (Kunwar Singh's estate) vs Arrah (siege)."
+      ],
+      "bihar": "'Who led the 1857 revolt in Bihar?' is one of the most repeated BPSC questions; it appears in at least 4 papers in this dataset.",
+      "expect": ["Kunwar Singh", "Peer Ali", "Danapur sepoys", "Arrah siege", "Amar Singh"],
+      "revision": ["Kunwar Singh = Jagdishpur, died 26 Apr 1858", "Peer Ali = Patna, hanged July 1857"]
+    },
+    "HIS_BIH/BHB/BHB_FOR": {
+      "title": "Formation of Bihar & its constitutional history",
+      "explain": "Bihar was separated from the Bengal Presidency in 1912 as the province of Bihar and Orissa, with Patna as capital. Orissa was separated in 1936 and Jharkhand in 2000.",
+      "facts": [
+        "The separation was announced at the Delhi Durbar of December 1911; the new province came into being on 22 March 1912, now celebrated as Bihar Diwas.",
+        "Sachchidanand Sinha was a leading campaigner for a separate Bihar; he was later the provisional chairman of the Constituent Assembly (December 1946).",
+        "The first sitting of the Bihar (and Orissa) Legislative Council was held in 1913.",
+        "Lord S.P. (Satyendra Prasanna) Sinha was the first Indian governor of a province (Bihar and Orissa, 1920).",
+        "Orissa became a separate province on 1 April 1936.",
+        "Under the 1935 Act, Mohammad Yunus headed the first Indian ministry in Bihar (April 1937); Shri Krishna Sinha's Congress ministry took over in July 1937.",
+        "Jharkhand was carved out on 15 November 2000 (Bihar Reorganisation Act, 2000)."
+      ],
+      "traps": [
+        "1912 = separate province (Bihar + Orissa); 1936 = Orissa separated; 2000 = Jharkhand. Don't mix them up.",
+        "First Indian governor (S.P. Sinha, 1920) vs first governor after Independence (Jairamdas Daulatram)."
+      ],
+      "bihar": "Bihar-specific administrative history; asked repeatedly in the 'Regional GK' segment.",
+      "expect": ["1912 / 1936 / 2000 dates", "Bihar Diwas (22 March)", "Sachchidanand Sinha", "First ministry 1937"],
+      "revision": ["22-03-1912 Bihar & Orissa", "01-04-1936 Orissa out", "15-11-2000 Jharkhand out"]
+    },
+    "GEO/BGEO/BG_RIV": {
+      "title": "Rivers & drainage of Bihar",
+      "explain": "Almost all of Bihar drains into the Ganga, which flows west to east across the state and divides it into North Bihar (Himalayan tributaries, flood-prone) and South Bihar (peninsular tributaries, often seasonal).",
+      "facts": [
+        "The Ganga enters Bihar near Chausa (Buxar) and leaves after Bhagalpur towards the Rajmahal hills.",
+        "North-bank tributaries (west to east): Ghaghra (Saryu), Gandak, Burhi Gandak, Bagmati, Kamla-Balan, Kosi and Mahananda.",
+        "The Kosi is called the 'Sorrow of Bihar' because of devastating floods and shifts in its course. The Kosi barrage is at Bhimnagar on the Nepal border.",
+        "The Gandak (Narayani) enters Bihar near Valmikinagar (Gandak barrage) and meets the Ganga near Hajipur-Sonpur.",
+        "South-bank tributaries: Karmanasa (from the Kaimur hills; forms part of the UP border), Sone (from Amarkantak; the largest southern tributary; Indrapuri barrage at Dehri), Punpun, Falgu (Gaya), Kiul and Chandan.",
+        "The Falgu at Gaya is formed by the Lilajan (Niranjana) and Mohana rivers."
+      ],
+      "traps": [
+        "Kosi = 'Sorrow of Bihar'; Damodar = 'Sorrow of Bengal'.",
+        "Karmanasa rises in Kaimur district (Bihar), not in Nepal.",
+        "Burhi Gandak is a separate river from the Gandak."
+      ],
+      "bihar": "River origin, confluence and barrage questions recur in almost every recent paper.",
+      "expect": ["Origin and confluence of the Sone, Punpun, Karmanasa and Falgu", "Kosi floods and barrage", "Number of districts along the Ganga"],
+      "revision": ["North: Ghaghra-Gandak-Burhi Gandak-Bagmati-Kamla-Kosi-Mahananda", "South: Karmanasa-Sone-Punpun-Falgu-Kiul"]
+    },
+    "HIS_IND/MOD/MOD_INC": {
+      "title": "Indian National Congress & early nationalism",
+      "explain": "The INC was founded in 1885. Its early phase (to 1905) was led by Moderates who used constitutional methods; the Extremists (Lal-Bal-Pal) demanded swaraj; the 1907 Surat session split the two groups.",
+      "facts": [
+        "First session: Bombay, 28 December 1885, presided by W.C. Bonnerjee; A.O. Hume was the founder-organiser; 72 delegates attended.",
+        "1886 Calcutta - Dadabhai Naoroji; 1887 Madras - Badruddin Tyabji (first Muslim president); 1888 Allahabad - George Yule (first Englishman).",
+        "1907 Surat - split (president Rash Behari Ghosh); 1916 Lucknow - reunion and Congress-League pact (A.C. Mazumdar).",
+        "1917 Calcutta - Annie Besant (first woman president); 1925 Kanpur - Sarojini Naidu (first Indian woman president).",
+        "1924 Belgaum - the only session Gandhi presided over; 1929 Lahore - Nehru, Purna Swaraj resolution; 1931 Karachi - Vallabhbhai Patel, resolution on Fundamental Rights.",
+        "1938 Haripura and 1939 Tripuri - Subhas Chandra Bose; 1940 Ramgarh - Maulana Azad."
+      ],
+      "traps": [
+        "First woman president (Annie Besant) vs first Indian woman president (Sarojini Naidu).",
+        "'Swaraj is my birthright' = Tilak; 'Poverty and Un-British Rule in India' = Dadabhai Naoroji."
+      ],
+      "bihar": "Bihar-related sessions: Bankipore (Patna) 1912 and Gaya 1922; Ramgarh 1940 (then in Bihar).",
+      "expect": ["Session-president pairs", "Firsts (Muslim, woman, Englishman)", "Moderate vs Extremist leaders"],
+      "revision": ["1885 Bonnerjee | 1907 Surat split | 1916 Lucknow pact | 1929 Lahore Purna Swaraj"]
+    },
+    "HIS_IND/MOD/MOD_GAN": {
+      "title": "Gandhian movements (1917-1942)",
+      "explain": "Gandhi's mass movements moved from local satyagrahas (1917-18) to national campaigns: Non-Cooperation (1920-22), Civil Disobedience (1930-34) and Quit India (1942).",
+      "facts": [
+        "Early satyagrahas: Champaran 1917, Ahmedabad mill strike 1918 (first hunger strike), Kheda 1918.",
+        "Rowlatt Act (March 1919) led to the Jallianwala Bagh massacre at Amritsar on 13 April 1919; the Hunter Committee inquired into it.",
+        "Non-Cooperation Movement launched 1 August 1920, linked with Khilafat; ratified at the Calcutta (Sept) and Nagpur (Dec 1920) sessions; withdrawn after Chauri Chaura (5 February 1922).",
+        "Dandi March 12 March - 6 April 1930 began Civil Disobedience; Gandhi-Irwin Pact 5 March 1931; Gandhi attended the Second Round Table Conference (1931).",
+        "Poona Pact (September 1932) between Gandhi and Ambedkar replaced separate electorates for the Depressed Classes with reserved seats.",
+        "Individual Satyagraha (1940): first satyagrahi Vinoba Bhave, second Jawaharlal Nehru.",
+        "Quit India resolution 8 August 1942 at Bombay (Gowalia Tank); slogan 'Do or Die'."
+      ],
+      "traps": [
+        "Chauri Chaura (UP, 1922) ended NCM; the Gandhi-Irwin Pact (1931) suspended CDM.",
+        "Only Gandhi attended the Second RTC for the Congress; the Congress boycotted the 1st and 3rd."
+      ],
+      "bihar": "Champaran (1917), Bihar Vidyapeeth (1921) and the Patna Secretariat martyrs (1942) link this topic to Bihar.",
+      "expect": ["Chronology ordering of movements", "Pacts and their dates", "First individual satyagrahi"],
+      "revision": ["1917 Champaran -> 1919 Rowlatt -> 1920 NCM -> 1930 Dandi -> 1932 Poona Pact -> 1940 Individual -> 1942 QIM"]
+    },
+    "HIS_BIH/BHA/BHA_EDU": {
+      "title": "Ancient education centres of Bihar",
+      "explain": "Bihar hosted the great Buddhist mahaviharas of ancient India: Nalanda, Vikramshila and Odantapuri.",
+      "facts": [
+        "Nalanda was founded by the Gupta ruler Kumaragupta I (5th century CE) and patronised by Harsha and the Palas; Xuanzang (Hiuen Tsang) studied there under Shilabhadra.",
+        "Nalanda was destroyed by Bakhtiyar Khalji around the end of the 12th century.",
+        "The excavated remains of Nalanda Mahavihara became a UNESCO World Heritage Site in 2016; a new Nalanda University (Nalanda University Act, 2010) functions at Rajgir.",
+        "Vikramshila was founded by the Pala king Dharmapala at Antichak (Bhagalpur); Atisha Dipankara is associated with it.",
+        "Odantapuri (near present Bihar Sharif) was founded by Gopala, founder of the Pala dynasty."
+      ],
+      "traps": [
+        "Nalanda founder = Kumaragupta I (Gupta); Vikramshila founder = Dharmapala (Pala). They are often swapped in options.",
+        "Taxila is in Pakistan, not Bihar."
+      ],
+      "bihar": "Core Bihar heritage topic; also linked to UNESCO sites in Bihar (Mahabodhi Temple 2002, Nalanda 2016).",
+      "expect": ["Founders of each university", "Chinese pilgrims", "UNESCO status", "Destruction by Bakhtiyar Khalji"],
+      "revision": ["Nalanda-Kumaragupta I | Vikramshila-Dharmapala | Odantapuri-Gopala"]
+    },
+    "HIS_IND/ANC/ANC_BUD": {
+      "title": "Buddhism",
+      "explain": "Founded by Gautama Buddha (Siddhartha) in the 6th-5th century BCE. Most of its key events took place in present-day Bihar and eastern Uttar Pradesh.",
+      "facts": [
+        "Birth at Lumbini (Nepal); enlightenment at Bodh Gaya (Uruvela) under a pipal tree; first sermon (Dharmachakra Pravartana) at Sarnath; death (Mahaparinirvana) at Kushinagar.",
+        "First Buddhist Council: Rajgriha (Saptaparni cave), under Ajatashatru, presided by Mahakassapa.",
+        "Second Council: Vaishali, under Kalashoka. Third Council: Pataliputra, under Ashoka, presided by Moggaliputta Tissa.",
+        "Fourth Council: Kashmir, under Kanishka, presided by Vasumitra; it led to the Hinayana/Mahayana division.",
+        "Tripitaka = Vinaya Pitaka (rules of the order), Sutta Pitaka (teachings) and Abhidhamma Pitaka (philosophy); Jatakas are tales of the Buddha's previous births.",
+        "The Mahabodhi Temple at Bodh Gaya is a UNESCO World Heritage Site (2002)."
+      ],
+      "traps": [
+        "Councils: Rajgriha -> Vaishali -> Pataliputra -> Kashmir (in that order).",
+        "Sarnath = first sermon; Bodh Gaya = enlightenment."
+      ],
+      "bihar": "Bodh Gaya, Rajgir, Vaishali, Nalanda and Pataliputra make Buddhism a high-yield topic with a Bihar connection.",
+      "expect": ["Councils (place, king, president)", "Four great events and their places", "Buddhist texts"],
+      "revision": ["Lumbini-Bodh Gaya-Sarnath-Kushinagar", "Councils R-V-P-K"]
+    },
+    "POL/PLOC/PL_PRI": {
+      "title": "Panchayati Raj",
+      "explain": "Rural local self-government was made constitutional by the 73rd Amendment (1992). Bihar's Panchayati Raj Act (2006) gives 50% reservation to women.",
+      "facts": [
+        "Balwant Rai Mehta Committee (1957) recommended 'democratic decentralisation' with a three-tier system; first implemented in Nagaur, Rajasthan on 2 October 1959.",
+        "Ashok Mehta Committee (1977) recommended a two-tier system.",
+        "73rd Amendment: in force 24 April 1993 (National Panchayati Raj Day); Part IX, Articles 243-243O; Eleventh Schedule with 29 subjects.",
+        "At least one-third of seats are reserved for women; State Election Commission (Art. 243K); State Finance Commission every five years (Art. 243I).",
+        "74th Amendment = municipalities: Part IXA, Twelfth Schedule (18 subjects). PESA Act, 1996 extends panchayats to Fifth Schedule areas.",
+        "Bihar was the first state to reserve 50% of panchayat seats for women (2006)."
+      ],
+      "traps": [
+        "11th Schedule (panchayats, 29 subjects) vs 12th Schedule (municipalities, 18 subjects).",
+        "Balwant Rai Mehta = three-tier; Ashok Mehta = two-tier."
+      ],
+      "bihar": "Bihar's 50% reservation for women in PRIs and its Gram Kachahari system are distinctive and get asked.",
+      "expect": ["Committees and recommendations", "Articles and Schedules", "Bihar's 50% women reservation"],
+      "revision": ["1957 BRM | 1959 Nagaur | 1992 73rd/74th | 1993 in force | 2006 Bihar 50%"]
+    },
+    "SCI/BIO/BI_DIS": {
+      "title": "Human diseases",
+      "explain": "Classify diseases by pathogen: bacteria, viruses, protozoa, fungi and helminths. Learn the vectors and the deficiency or genetic diseases separately.",
+      "facts": [
+        "Bacterial: tuberculosis (Mycobacterium tuberculosis; BCG vaccine), cholera (Vibrio cholerae), typhoid (Salmonella typhi; Widal test), tetanus, diphtheria, plague (Yersinia pestis), leprosy (Mycobacterium leprae).",
+        "Viral: polio, measles, rabies, hepatitis, dengue and chikungunya (Aedes mosquito), AIDS (HIV), COVID-19 (SARS-CoV-2).",
+        "Protozoan: malaria (Plasmodium; female Anopheles mosquito), kala-azar (Leishmania donovani; sand fly), amoebic dysentery (Entamoeba histolytica).",
+        "Genetic: haemophilia and colour blindness (X-linked), sickle-cell anaemia, Down syndrome (trisomy 21).",
+        "Quinine (from cinchona bark) is the classical anti-malarial."
+      ],
+      "traps": [
+        "Dengue is spread by Aedes; malaria by female Anopheles.",
+        "Kala-azar is protozoan (not viral), and is endemic in parts of Bihar."
+      ],
+      "bihar": "Kala-azar elimination and encephalitis (AES) outbreaks in Muzaffarpur link this topic to Bihar current affairs.",
+      "expect": ["Pathogen-disease-vector matching", "Vaccines and tests", "Genetic disorders"],
+      "revision": ["Bacteria: TB, cholera, typhoid, tetanus, plague, leprosy", "Protozoa: malaria, kala-azar, amoebiasis"]
+    },
+    "SCI/BIO/BI_NUT": {
+      "title": "Nutrition, vitamins & minerals",
+      "explain": "Vitamins are either fat-soluble (A, D, E, K) or water-soluble (B-complex, C). Each deficiency causes a characteristic disease.",
+      "facts": [
+        "A (retinol) - night blindness, xerophthalmia; D (calciferol) - rickets in children, osteomalacia in adults; made in the skin in sunlight.",
+        "B1 (thiamine) - beriberi; B3 (niacin) - pellagra; B12 (cobalamin, contains cobalt) - pernicious anaemia.",
+        "C (ascorbic acid) - scurvy; destroyed by heat; rich sources are amla and citrus fruits.",
+        "K - needed for blood clotting; E (tocopherol) - antioxidant, linked to fertility.",
+        "Minerals: iodine - goitre; iron - anaemia (part of haemoglobin); calcium - bones and teeth.",
+        "Protein-energy malnutrition: kwashiorkor (protein deficiency) and marasmus (deficiency of both protein and calories)."
+      ],
+      "traps": [
+        "Vitamin K (clotting) vs vitamin E (fertility/antioxidant).",
+        "The vitamin containing cobalt is B12."
+      ],
+      "bihar": "No direct Bihar link, but the topic recurs consistently across papers.",
+      "expect": ["Vitamin-deficiency disease pairs", "Fat- vs water-soluble vitamins", "Mineral deficiencies"],
+      "revision": ["A-night blindness, B1-beriberi, B3-pellagra, B12-anaemia, C-scurvy, D-rickets, K-clotting"]
+    },
+    "GEO/BGEO/BG_LOC": {
+      "title": "Bihar - location, boundaries, area & districts",
+      "explain": "Bihar is a land-locked state in the middle Ganga plain. It borders Nepal to the north, West Bengal to the east, Uttar Pradesh to the west and Jharkhand to the south.",
+      "facts": [
+        "Area about 94,163 sq km - 12th largest state by area.",
+        "Extent roughly 24 deg 20' N to 27 deg 31' N and 83 deg 19' E to 88 deg 17' E.",
+        "38 districts grouped into 9 divisions; Patna is the capital.",
+        "Census 2011: population about 10.41 crore (3rd most populous state); density 1,106 per sq km (highest among large states); sex ratio 918; literacy 61.8%.",
+        "Largest district by area: West Champaran; smallest: Sheohar. Most populous district: Patna; least populous: Sheikhpura."
+      ],
+      "traps": [
+        "Bihar is 12th by area but 3rd by population.",
+        "Only Nepal is an international neighbour; Bihar has no coastline."
+      ],
+      "bihar": "A core Bihar static topic; census-based questions are frequent.",
+      "expect": ["Neighbouring states/country", "Census 2011 indicators", "District extremes"],
+      "revision": ["N-Nepal, E-WB, W-UP, S-Jharkhand", "94,163 sq km | 38 districts | 9 divisions"]
+    },
+    "ENV/EBIE/ENB_PA": {
+      "title": "Protected areas & wildlife of Bihar",
+      "explain": "Bihar's protected-area network includes one national park and tiger reserve (Valmiki), the Vikramshila Gangetic Dolphin Sanctuary, and wetlands of international importance (Ramsar sites).",
+      "facts": [
+        "Valmiki National Park and Tiger Reserve (West Champaran) is Bihar's only national park and tiger reserve; it adjoins Chitwan in Nepal.",
+        "The Vikramshila Gangetic Dolphin Sanctuary (1991) protects the Sultanganj-Kahalgaon stretch of the Ganga in Bhagalpur district.",
+        "The Gangetic river dolphin was declared India's National Aquatic Animal in 2009.",
+        "Kanwar Lake (Kabartal), Begusarai, was Bihar's first Ramsar site (2020); it is an oxbow wetland. Nagi and Nakti bird sanctuaries (Jamui) were added in 2024.",
+        "Other sanctuaries: Kaimur (the largest in Bihar), Bhimbandh (Munger), Gautam Buddha (Gaya), Rajgir (Pant)."
+      ],
+      "traps": [
+        "Valmiki is the only national park in Bihar; Kaimur is a wildlife sanctuary, not a national park.",
+        "First Ramsar site in Bihar = Kanwar Lake (2020)."
+      ],
+      "bihar": "This is where Environment and Bihar overlap; BPSC asks it in both static and current-affairs form.",
+      "expect": ["Only national park / tiger reserve", "Dolphin sanctuary and the National Aquatic Animal", "Ramsar sites of Bihar"],
+      "revision": ["Valmiki (NP + TR) | Vikramshila (dolphin) | Kanwar (1st Ramsar 2020)"]
+    },
+    "POL/PFED/PF_EME": {
+      "title": "Emergency provisions",
+      "explain": "Part XVIII (Articles 352-360) provides for three kinds of emergency: national (352), failure of constitutional machinery in a state, i.e. President's Rule (356), and financial (360).",
+      "facts": [
+        "Art. 352 grounds: war, external aggression or armed rebellion. The 44th Amendment (1978) replaced 'internal disturbance' with 'armed rebellion'.",
+        "A national emergency was proclaimed in 1962, 1971 and 1975 (the 1975 one on grounds of internal disturbance).",
+        "Parliament must approve a 352 proclamation within one month, by special majority; for 356 the limit is two months, with a normal maximum of three years.",
+        "Art. 358 suspends Art. 19 automatically during a war/external-aggression emergency; under Art. 359 the enforcement of Arts. 20 and 21 can never be suspended (44th Amendment).",
+        "S.R. Bommai v. Union of India (1994) made President's Rule open to judicial review.",
+        "A financial emergency (Art. 360) has never been declared."
+      ],
+      "traps": [
+        "Approval: 352 within 1 month vs 356 within 2 months.",
+        "Arts. 20 and 21 remain enforceable even during an emergency."
+      ],
+      "bihar": "Bihar has had President's Rule several times. Expect questions combining Art. 356 and the Governor's report.",
+      "expect": ["Article numbers and grounds", "Approval periods", "44th Amendment safeguards"],
+      "revision": ["352 national | 356 state | 360 financial (never used)"]
+    }
+  }
+}

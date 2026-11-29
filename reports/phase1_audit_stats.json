@@ -1,0 +1,268 @@
+{
+ "source": "BPSC General Studies Chapterwise Solved Papers (YCT Publications, Chief Editor A.K. Mahajan)",
+ "pdf_pages": 495,
+ "records_parsed": 4067,
+ "scope": {
+  "prelims": 4023,
+  "non_prelims_only": 43,
+  "untagged": 1
+ },
+ "cross_listed_duplicates": 63,
+ "unique_prelims_questions": 3960,
+ "expected_prelims_questions": 4000,
+ "papers": [
+  {
+   "paper_id": "BPSC_PRE_38",
+   "label": "38th BPSC Prelims 1992-93",
+   "expected": 100,
+   "found": 99,
+   "missing": 1
+  },
+  {
+   "paper_id": "BPSC_PRE_39",
+   "label": "39th BPSC Prelims 1994",
+   "expected": 150,
+   "found": 148,
+   "missing": 2
+  },
+  {
+   "paper_id": "BPSC_PRE_40",
+   "label": "40th BPSC Prelims 1995",
+   "expected": 150,
+   "found": 150,
+   "missing": 0
+  },
+  {
+   "paper_id": "BPSC_PRE_41",
+   "label": "41st BPSC Prelims 1996",
+   "expected": 150,
+   "found": 146,
+   "missing": 4
+  },
+  {
+   "paper_id": "BPSC_PRE_42",
+   "label": "42nd BPSC Prelims 1997-98",
+   "expected": 150,
+   "found": 148,
+   "missing": 2
+  },
+  {
+   "paper_id": "BPSC_PRE_43",
+   "label": "43rd BPSC Prelims 1999",
+   "expected": 150,
+   "found": 150,
+   "missing": 0
+  },
+  {
+   "paper_id": "BPSC_PRE_44",
+   "label": "44th BPSC Prelims 2000-01",
+   "expected": 150,
+   "found": 150,
+   "missing": 0
+  },
+  {
+   "paper_id": "BPSC_PRE_45",
+   "label": "45th BPSC Prelims 2002",
+   "expected": 150,
+   "found": 150,
+   "missing": 0
+  },
+  {
+   "paper_id": "BPSC_PRE_46",
+   "label": "46th BPSC Prelims 2003-04",
+   "expected": 150,
+   "found": 148,
+   "missing": 2
+  },
+  {
+   "paper_id": "BPSC_PRE_47",
+   "label": "47th BPSC Prelims 2004-05",
+   "expected": 150,
+   "found": 147,
+   "missing": 3
+  },
+  {
+   "paper_id": "BPSC_PRE_48_52",
+   "label": "48th-52nd BPSC Prelims 2007-08",
+   "expected": 150,
+   "found": 146,
+   "missing": 4
+  },
+  {
+   "paper_id": "BPSC_PRE_53_55",
+   "label": "53rd-55th BPSC Prelims 2011",
+   "expected": 150,
+   "found": 149,
+   "missing": 1
+  },
+  {
+   "paper_id": "BPSC_PRE_56_59",
+   "label": "56th-59th BPSC Prelims 2015",
+   "expected": 150,
+   "found": 149,
+   "missing": 1
+  },
+  {
+   "paper_id": "BPSC_PRE_60_62",
+   "label": "60th-62nd BPSC Prelims 2016-17",
+   "expected": 150,
+   "found": 149,
+   "missing": 1
+  },
+  {
+   "paper_id": "BPSC_PRE_63",
+   "label": "63rd BPSC Prelims 2017-18",
+   "expected": 150,
+   "found": 150,
+   "missing": 0
+  },
+  {
+   "paper_id": "BPSC_PRE_64",
+   "label": "64th BPSC Prelims 2018-19",
+   "expected": 150,
+   "found": 150,
+   "missing": 0
+  },
+  {
+   "paper_id": "BPSC_PRE_65",
+   "label": "65th BPSC Prelims 2019",
+   "expected": 150,
+   "found": 148,
+   "missing": 2
+  },
+  {
+   "paper_id": "BPSC_PRE_65_RE",
+   "label": "65th BPSC Prelims Re-exam 2019",
+   "expected": 150,
+   "found": 150,
+   "missing": 0
+  },
+  {
+   "paper_id": "BPSC_PRE_66",
+   "label": "66th BPSC Prelims 2020",
+   "expected": 150,
+   "found": 140,
+   "missing": 10
+  },
+  {
+   "paper_id": "BPSC_PRE_66_RE",
+   "label": "66th BPSC Prelims Re-exam 2020",
+   "expected": 150,
+   "found": 150,
+   "missing": 0
+  },
+  {
+   "paper_id": "BPSC_PRE_67_CANCELLED",
+   "label": "67th BPSC Prelims (Cancelled) 2021-22",
+   "expected": 150,
+   "found": 148,
+   "missing": 2
+  },
+  {
+   "paper_id": "BPSC_PRE_67_RE",
+   "label": "67th BPSC Prelims Re-exam 2021",
+   "expected": 150,
+   "found": 149,
+   "missing": 1
+  },
+  {
+   "paper_id": "BPSC_PRE_68",
+   "label": "68th BPSC Prelims 2022",
+   "expected": 150,
+   "found": 149,
+   "missing": 1
+  },
+  {
+   "paper_id": "BPSC_PRE_69",
+   "label": "69th BPSC Prelims 2023",
+   "expected": 150,
+   "found": 150,
+   "missing": 0
+  },
+  {
+   "paper_id": "BPSC_PRE_70",
+   "label": "70th BPSC Prelims 2024",
+   "expected": 150,
+   "found": 147,
+   "missing": 3
+  },
+  {
+   "paper_id": "BPSC_PRE_70_RE",
+   "label": "70th BPSC Prelims Re-exam 2024",
+   "expected": 150,
+   "found": 150,
+   "missing": 0
+  },
+  {
+   "paper_id": "BPSC_PRE_71",
+   "label": "71st BPSC Prelims 2025",
+   "expected": 150,
+   "found": 150,
+   "missing": 0
+  }
+ ],
+ "non_prelims_papers": {
+  "BIHAR_ADEO_2026_04_17": 80,
+  "BPSC_SPECIAL_TEACHER_2026_VI_VIII": 40
+ },
+ "quality_flags": {
+  "answer_explanation_mismatch": 9,
+  "official_answer_mentioned": 16,
+  "stray_tag_removed_from_explanation": 2,
+  "answer_disputed": 17,
+  "deleted_by_bpsc": 28,
+  "answer_marked_star": 55,
+  "source_tag_missing": 1,
+  "answer_missing_in_source": 2,
+  "explanation_missing": 4,
+  "cross_listed_duplicate": 63,
+  "multiple_answers_accepted": 2,
+  "options_noncontiguous": 1,
+  "figure_dependent": 8,
+  "math_layout_may_be_garbled": 13
+ },
+ "answer_status": {
+  "source_book_key": 3867,
+  "source_book_key_needs_review": 93
+ },
+ "numbering_irregularities": [
+  {
+   "type": "numbering_irregularity",
+   "chapter": "C. HISTORY OF MODERN INDIA",
+   "expected": 505,
+   "found": 514,
+   "page": 102
+  },
+  {
+   "type": "numbering_irregularity",
+   "chapter": "B. CHEMISTRY",
+   "expected": 200,
+   "found": 150,
+   "page": 340
+  },
+  {
+   "type": "numbering_irregularity",
+   "chapter": "MISCELLANEOUS",
+   "expected": 48,
+   "found": 58,
+   "page": 428
+  },
+  {
+   "type": "numbering_irregularity",
+   "chapter": "MISCELLANEOUS",
+   "expected": 59,
+   "found": 48,
+   "page": 429
+  }
+ ],
+ "missing_printed_pages": [
+  102
+ ],
+ "exact_repeat_groups": 36,
+ "exact_repeat_questions": 76,
+ "concept_groups": 69,
+ "concept_group_questions": 150,
+ "classification_fallback": 106,
+ "five_option_questions": 1482,
+ "figure_dependent": 8
+}
