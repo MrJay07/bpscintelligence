@@ -1,0 +1,17 @@
+# Generated from a copyrighted source book - regenerate with `python -I pipeline/run_all.py`
+data/interim/
+data/processed/
+web/public/data/
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Web
+web/node_modules/
+web/.next/
+web/out/
+web/next-env.d.ts
+web/tsconfig.tsbuildinfo
